@@ -1,0 +1,19 @@
+body {
+   background-color: beige;
+   font-family: Arial, sans-serif;
+   link-height: 1.8;
+   margin: 20px;
+   padding: 15px;
+   direction: rtl;
+}
+   h1 {
+    color: darkslategray;
+      text-align: center;
+   }
+      h2, h3 {
+        color: seagreen;
+      }
+    p {
+      font-size: 18px;
+       color: black;
+    }
